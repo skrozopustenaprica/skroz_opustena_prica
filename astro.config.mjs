@@ -2,5 +2,5 @@
 import { defineConfig } from 'astro/config';
 
 // Kad povežeš domen, otkomentariši liniju ispod i upiši svoj domen.
-// site: 'https://tvojdomen.rs',
+site: 'https://skrozopustenaprica.com',
 export default defineConfig({});
