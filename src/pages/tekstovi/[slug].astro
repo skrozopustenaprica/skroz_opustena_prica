@@ -1,0 +1,28 @@
+---
+import { render } from 'astro:content';
+import Layout from '../../layouts/Layout.astro';
+import { getObjavljeni, formatDatum } from '../../lib/tekstovi';
+
+export async function getStaticPaths() {
+  const tekstovi = await getObjavljeni();
+  return tekstovi.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { title, date, opis, image } = entry.data;
+---
+
+<Layout title={`${title} | Skroz Opuštena Priča`} description={opis}>
+  <article class="post">
+    <div class="wrap">
+      <a class="back" href="/tekstovi">← Svi tekstovi</a>
+      <p class="meta">{formatDatum(date)}</p>
+      <h1>{title}</h1>
+      {image && <img class="cover" src={image} alt="" />}
+      <div class="prose">
+        <Content />
+      </div>
+    </div>
+  </article>
+</Layout>

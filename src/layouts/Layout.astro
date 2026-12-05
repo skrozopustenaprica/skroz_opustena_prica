@@ -37,20 +37,15 @@ const {
   <body>
     <header>
       <div class="wrap">
-        <a href="/" aria-label="Skroz Opuštena Priča">
-          <img src="/images/logo.png" alt="Skroz Opuštena Priča" width="1248" height="198" />
-        </a>
-        <div class="right">
-          <nav>
-            <a href="/#price">Priče</a>
-            <a href="/#o-nama">O nama</a>
-            <a href="/#kontakt">Kontakt</a>
-          </nav>
+        <div class="top">
           <button class="mode" id="mode" type="button" aria-label="Promeni temu">
             <svg id="ico" viewBox="0 0 24 24" aria-hidden="true"></svg>
             <span id="lbl"></span>
           </button>
         </div>
+        <a class="logo" href="/" aria-label="Skroz Opuštena Priča">
+          <img src="/images/logo.png" alt="Skroz Opuštena Priča" width="1248" height="198" />
+        </a>
       </div>
     </header>
 
@@ -58,12 +53,8 @@ const {
       <slot />
     </main>
 
-    <footer id="kontakt">
-      <div class="wrap">
-        <h2>Ostanimo u kontaktu</h2>
-        <p>Prati nas na TikTok-u i Instagramu i javi nam o čemu želiš da pričamo sledeće.</p>
-        <a class="btn" href="/">Prati kanal</a>
-      </div>
+    <footer>
+      <p class="tag">#skrozopustenaprica</p>
     </footer>
 
     <script>

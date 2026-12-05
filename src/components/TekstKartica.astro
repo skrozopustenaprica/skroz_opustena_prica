@@ -1,0 +1,13 @@
+---
+import { formatDatum } from '../lib/tekstovi';
+
+const { entry } = Astro.props;
+const { title, date, opis } = entry.data;
+---
+
+<article class="card">
+  <p class="meta">{formatDatum(date)}</p>
+  <h3><a href={`/tekstovi/${entry.id}`}>{title}</a></h3>
+  {opis && <p>{opis}</p>}
+  <a class="textlink" href={`/tekstovi/${entry.id}`}>Pročitaj</a>
+</article>

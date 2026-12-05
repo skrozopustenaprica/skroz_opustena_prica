@@ -1,0 +1,29 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import TekstKartica from '../../components/TekstKartica.astro';
+import { getObjavljeni } from '../../lib/tekstovi';
+
+const tekstovi = await getObjavljeni();
+---
+
+<Layout title="Tekstovi | Skroz Opuštena Priča" description="Svi naši tekstovi na jednom mestu.">
+  <section class="page-head">
+    <div class="wrap">
+      <a class="back" href="/">← Nazad</a>
+      <h1>Tekstovi</h1>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="wrap">
+      {
+        tekstovi.length > 0 ? (
+          <div class="grid">
+            {tekstovi.map((entry) => <TekstKartica entry={entry} />)}
+          </div>
+        ) : (
+          <p>Prvi tekstovi stižu uskoro.</p>
+        )
+      }
+    </div>
+  </section>
+</Layout>

@@ -10,7 +10,7 @@ h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.2
 a{color:inherit}
 :focus-visible{outline:3px solid var(--focus);outline-offset:3px}
 header :focus-visible,footer :focus-visible{outline-color:var(--teal)}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
 header{background:var(--night);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
 header img{display:block;height:auto;width:min(520px,100%)}
@@ -45,3 +45,55 @@ footer .btn{background:#C99A74;color:var(--night)}
 footer .btn:hover{background:var(--cream)}
 @media(max-width:720px){.about .wrap{grid-template-columns:1fr;gap:8px}.hero{padding:56px 0 48px}.right{gap:16px;width:100%;justify-content:space-between}nav{gap:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ---- Tekstovi, teme, stranice ---- */
+.page-head{padding:64px 0 24px}
+.page-head h1{font-size:clamp(2rem,4.5vw,3rem)}
+.page-head p{max-width:56ch;margin:16px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0}
+.chip{display:inline-block;padding:6px 16px;border-radius:999px;border:1.5px solid var(--btn);color:var(--text);text-decoration:none;font-weight:600;font-size:.92rem;transition:background .2s,color .2s}
+.chip:hover,.chip[aria-current="page"]{background:var(--btn);color:var(--btn-text)}
+.meta{font-size:.9rem;opacity:.85;margin:0 0 10px}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.textlink{color:var(--link);font-weight:700}
+.social-card{display:block;text-decoration:none}
+.social-card h3{margin-bottom:8px}
+.social-card:hover{transform:translateY(-3px)}
+.social-card{transition:transform .2s,background .3s,color .3s}
+.post{padding:56px 0 80px}
+.post .wrap{max-width:720px}
+.post h1{font-size:clamp(2rem,4.5vw,2.8rem);margin:12px 0 16px}
+.post .cover{display:block;width:100%;height:auto;border-radius:14px;margin:24px 0}
+.back{display:inline-block;margin-bottom:20px;font-weight:700;text-decoration:none;color:var(--link)}
+.prose{font-size:1.1rem}
+.prose h2{font-size:1.6rem;margin:2em 0 .6em}
+.prose h3{font-size:1.3rem;margin:1.6em 0 .5em}
+.prose p{margin:0 0 1.2em}
+.prose a{color:var(--link);text-decoration:underline}
+.prose ul,.prose ol{padding-left:1.4em;margin:0 0 1.2em}
+.prose li{margin-bottom:.4em}
+.prose img{max-width:100%;height:auto;border-radius:10px}
+.prose blockquote{margin:1.5em 0;padding:4px 0 4px 20px;border-left:4px solid var(--c1);font-style:italic}
+
+/* ---- početna: logo, Ko smo mi, tekstovi, mreže ---- */
+[hidden]{display:none!important}
+header .wrap{flex-direction:column;align-items:stretch;justify-content:flex-start;gap:6px;padding-top:12px;padding-bottom:30px}
+header .top{display:flex;justify-content:flex-end}
+header .logo{display:block;margin:0 auto;width:min(900px,100%)}
+header .logo img{width:100%;height:auto;display:block}
+.about-us{padding:64px 0 56px;text-align:center}
+.about-us h1{font-size:clamp(2.2rem,6vw,3.2rem)}
+.about-us .prose{max-width:1000px;margin:32px auto 0;text-align:left;font-size:1.2rem}
+.closing{font-family:"Young Serif",Georgia,serif;font-size:1.5rem;text-align:center;margin:1.8em 0 0;color:var(--head)}
+.tekstovi-sec{background:var(--panel);padding:64px 0;transition:background .3s}
+.big-card{display:block;text-decoration:none;background:var(--card);color:var(--card-text);border-radius:18px;padding:44px 28px;border-top:6px solid var(--c1);text-align:center;transition:transform .2s,background .3s,color .3s}
+.big-card:hover{transform:translateY(-4px)}
+.big-card h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:10px;color:var(--head)}
+.big-card p{margin:0 0 14px;font-size:1.1rem}
+.big-card .go{font-weight:700;color:var(--link)}
+.social-sec{padding:72px 0;text-align:center}
+.social-sec p{max-width:70ch;margin:0 auto 28px;font-size:1.15rem}
+.pills{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.pills .btn{padding:16px 34px;font-size:1.05rem}
+footer .tag{font-family:"Young Serif",Georgia,serif;font-size:1.6rem;color:var(--teal);margin:0}
