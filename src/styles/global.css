@@ -1,0 +1,47 @@
+:root{--night:#0D0D22;--teal:#5BB8CC;--cream:#F5EFE6;
+--bg:#F5EFE6;--text:#4A3728;--head:#4A3728;--panel:#E8DCC8;--card:#F5EFE6;--card-text:#4A3728;--c1:#A67B5B;--c2:#1E4A6B;--c3:#D4C4A8;--link:#1E4A6B;--btn:#A67B5B;--btn-text:#F5EFE6;--btn-hover:#8B5E3C;--line:transparent;--foot-h:#5BB8CC;--foot-text:#D4C4A8;--focus:#1E4A6B;color-scheme:light;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12122B;--text:#D4C4A8;--head:#F5EFE6;--panel:#191937;--card:#212147;--card-text:#D4C4A8;--c1:#A67B5B;--c2:#5BB8CC;--c3:#D4C4A8;--link:#5BB8CC;--btn:#C99A74;--btn-text:#0D0D22;--btn-hover:#F5EFE6;--line:#2E2E5E;--focus:#5BB8CC;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12122B;--text:#D4C4A8;--head:#F5EFE6;--panel:#191937;--card:#212147;--card-text:#D4C4A8;--c1:#A67B5B;--c2:#5BB8CC;--c3:#D4C4A8;--link:#5BB8CC;--btn:#C99A74;--btn-text:#0D0D22;--btn-hover:#F5EFE6;--line:#2E2E5E;--focus:#5BB8CC;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--night)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.65 "Nunito Sans",system-ui,sans-serif;transition:background .3s,color .3s}
+h1,h2,h3{font-family:"Young Serif",Georgia,serif;font-weight:400;line-height:1.2;margin:0;color:var(--head);transition:color .3s}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+header :focus-visible,footer :focus-visible{outline-color:var(--teal)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header{background:var(--night);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+header img{display:block;height:auto;width:min(520px,100%)}
+.right{display:flex;align-items:center;gap:26px}
+nav{display:flex;gap:26px}
+nav a{color:var(--cream);text-decoration:none;font-weight:600}
+nav a:hover{color:var(--teal)}
+.mode{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--cream);border:1.5px solid #5BB8CC88;border-radius:999px;padding:8px 16px;font:600 15px "Nunito Sans",system-ui,sans-serif;cursor:pointer;transition:background .2s,border-color .2s}
+.mode:hover{background:#5BB8CC22;border-color:var(--teal)}
+.mode svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hero{padding:88px 0 72px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.6rem);max-width:15ch}
+.hero p{max-width:52ch;margin:24px 0 32px;font-size:1.15rem}
+.btn{display:inline-block;background:var(--btn);color:var(--btn-text);padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:700;transition:background .2s}
+.btn:hover{background:var(--btn-hover)}
+.panel{background:var(--panel);padding:72px 0;transition:background .3s}
+.panel h2,.about h2{font-size:2rem;margin-bottom:32px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{background:var(--card);color:var(--card-text);border-radius:14px;padding:28px;border-top:5px solid var(--c1);transition:background .3s,color .3s}
+.card:nth-child(2){border-top-color:var(--c2)}
+.card:nth-child(3){border-top-color:var(--c3)}
+.card h3{font-size:1.3rem;margin-bottom:10px}
+.card p{margin:0 0 16px}
+.card a{color:var(--link);font-weight:700}
+.about{padding:80px 0}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:48px}
+.about p{margin:0 0 16px;max-width:52ch}
+footer{background:var(--night);color:var(--foot-text);border-top:1px solid var(--line);padding:56px 0;text-align:center}
+footer h2{font-size:1.8rem;margin-bottom:12px;color:var(--foot-h)}
+footer p{margin:0 auto 24px;max-width:46ch}
+footer .btn{background:#C99A74;color:var(--night)}
+footer .btn:hover{background:var(--cream)}
+@media(max-width:720px){.about .wrap{grid-template-columns:1fr;gap:8px}.hero{padding:56px 0 48px}.right{gap:16px;width:100%;justify-content:space-between}nav{gap:16px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
