@@ -1,0 +1,51 @@
+media:
+  input: public/images/tekstovi
+  output: /images/tekstovi
+
+content:
+  - name: tekstovi
+    label: Tekstovi
+    type: collection
+    path: src/content/tekstovi
+    filename: "{primary}.md"
+    create:
+      label: Novi tekst
+    view:
+      fields: [title, date, draft]
+      primary: title
+    fields:
+      - name: title
+        label: Naslov
+        type: string
+        required: true
+      - name: date
+        label: Datum objave
+        type: date
+        required: true
+      - name: opis
+        label: Kratak opis (prikazuje se na kartici)
+        type: text
+      - name: image
+        label: Naslovna slika (nije obavezna)
+        type: image
+      - name: draft
+        label: Nacrt (ako je uključeno, tekst se ne vidi na sajtu)
+        type: boolean
+      - name: body
+        label: Tekst
+        type: rich-text
+
+  - name: ko-smo-mi
+    label: Ko smo mi (početna strana)
+    type: file
+    path: src/content/stranice/ko-smo-mi.md
+    fields:
+      - name: title
+        label: Naslov
+        type: string
+      - name: body
+        label: Tekst
+        type: rich-text
+      - name: zakljucak
+        label: Završna rečenica
+        type: string
