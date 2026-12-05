@@ -35,3 +35,5 @@ Sajt se otvara na http://localhost:4321.
 4. Domen: u projektu otvori **Custom domains** i dodaj svoj domen.
 
 Svaki novi commit na `main` automatski objavljuje novu verziju.
+
+// nesto bezveze
