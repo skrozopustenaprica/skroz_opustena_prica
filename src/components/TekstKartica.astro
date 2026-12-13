@@ -1,13 +1,14 @@
 ---
-import { formatDatum } from '../lib/tekstovi';
+import { formatDatum, izvod } from '../lib/tekstovi';
 
 const { entry } = Astro.props;
-const { title, date, opis } = entry.data;
+const { title, date } = entry.data;
+const kratko = izvod(entry);
 ---
 
 <article class="card">
   <p class="meta">{formatDatum(date)}</p>
   <h3><a href={`/tekstovi/${entry.id}`}>{title}</a></h3>
-  {opis && <p>{opis}</p>}
-  <a class="textlink" href={`/tekstovi/${entry.id}`}>Pročitaj</a>
+  {kratko && <p class="excerpt">{kratko}</p>}
+  <a class="btn" href={`/tekstovi/${entry.id}`}>Pročitaj tekst</a>
 </article>

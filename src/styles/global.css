@@ -97,3 +97,16 @@ header .logo img{width:100%;height:auto;display:block}
 .pills{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
 .pills .btn{padding:16px 34px;font-size:1.05rem}
 footer .tag{font-family:"Young Serif",Georgia,serif;font-size:1.6rem;color:var(--teal);margin:0}
+/* ---- kartice: dugme na dnu, ritam teksta ---- */
+.card{display:flex;flex-direction:column}
+.card .excerpt{flex:1}
+.card a.btn{align-self:flex-start;color:var(--btn-text);padding:10px 22px;text-decoration:none}
+.card a.btn:hover{background:var(--btn-hover);color:var(--btn-text)}
+.back-bottom{margin-top:48px;color:var(--btn-text);text-decoration:none}
+.prose{line-height:1.85}
+.prose p{margin:0 0 1.5em}
+.prose p:has(> br){margin-bottom:1.5em}
+.prose strong{color:var(--head)}
+.prose hr{border:0;margin:2.4em auto;text-align:center;height:auto;overflow:visible}
+.prose hr::after{content:"✦  ✦  ✦";color:var(--c1);letter-spacing:.4em;font-size:.9rem}
+.prose h2,.prose h3{font-family:"Young Serif",Georgia,serif;color:var(--head)}

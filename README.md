@@ -8,6 +8,10 @@ Sajt napravljen u [Astro](https://astro.build). Tekstove pišeš u Pages CMS-u, 
 2. **Tekstovi**, pa **Novi tekst**. Upiši naslov, datum, kratak opis i tekst.
 3. **Save**. Za minut-dva je tekst na sajtu.
 
+**Važno:** u **Kratak opis** idu samo 1-2 rečenice (to se vidi na kartici). Ceo tekst ide u polje **Tekst**.
+
+**Ritam teksta:** Enter pravi novi pasus (razmak), Shift+Enter novi red unutar pasusa. Kucaj `/` za naslov, citat, listu ili razdvajač (✦ ✦ ✦). Bold i italik su na označenom tekstu (Ctrl+B / Ctrl+I).
+
 Ako uključiš polje **Nacrt**, tekst se čuva, ali se ne vidi na sajtu.
 
 Tekst "Ko smo mi?" na početnoj menjaš u istom editoru, pod **Ko smo mi (početna strana)**.
